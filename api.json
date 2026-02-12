@@ -1,0 +1,51 @@
+{
+  "category": "GHOST_HAUNTING",
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/siguanaba",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+  "phenomenon": {
+    "id": "siguanaba",
+    "name": "La Siguanaba",
+    "aliases": [
+      {
+        "name": "Cegua"
+      },
+      {
+        "name": "Segua"
+      },
+      {
+        "name": "Siguanaba"
+      },
+      {
+        "name": "Cigua"
+      }
+    ],
+    "category": "GHOST_HAUNTING",
+    "subcategory": "Vengeful spirit",
+    "tags": [
+      "ghost",
+      "haunting",
+      "spirit",
+      "supernatural"
+    ],
+    "status": "documented",
+    "description": {
+      "summary": "Ghostly woman who appears beautiful from behind but has a horrific face, punishing unfaithful men",
+      "full": "Ghostly woman who appears beautiful from behind but has a horrific face, punishing unfaithful men"
+    }
+  }
+}
