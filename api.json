@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/siguanaba",
     "maintainers": [
       {
@@ -16,72 +16,125 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "siguanaba",
     "name": "La Siguanaba",
-    "aliases": [],
+    "aliases": [
+      { "name": "Siguanaba", "language": "Spanish", "region": "El Salvador, Guatemala" },
+      { "name": "Sihuanaba", "language": "Spanish (alt.)", "region": "El Salvador, Guatemala" },
+      { "name": "Ciguanaba", "language": "Spanish (alt.)", "region": "El Salvador" },
+      { "name": "Sihuehuet", "language": "Nahuat (Pipil)", "region": "El Salvador (Cuscatlán)", "meaning": "'beautiful woman' — her original name in Salvadoran Cuscatleca tradition" },
+      { "name": "Cigua", "language": "Spanish (from Nahuatl cihuatl 'woman')", "region": "Honduras and Nicaragua" },
+      { "name": "Cegua", "language": "Spanish", "region": "Costa Rica" },
+      { "name": "La Sucia", "language": "Spanish", "region": "Honduras", "meaning": "'the dirty one'" },
+      { "name": "Macihuatli", "language": "Nahuatl", "region": "parts of Mexico" }
+    ],
     "category": "GHOST_HAUNTING",
-    "subcategory": "Vengeful spirit",
+    "subcategory": "Vengeful female spirit (Central American folklore)",
     "tags": [
+      "central-america",
       "folklore",
-      "mythology"
+      "shapeshifter",
+      "vengeful-spirit",
+      "el-salvador",
+      "guatemala",
+      "honduras",
+      "nicaragua",
+      "costa-rica",
+      "nahuat-pipil"
     ],
     "status": "documented",
     "description": {
-      "summary": "Ghostly woman who appears beautiful from behind but has a horrific face, punishing unfaithful men This phenomenon represents an important part of Central American folklore and cultural heritage, with documented accounts and traditions spanning generations.",
-      "full": "Ghostly woman who appears beautiful from behind but has a horrific face, punishing unfaithful men This phenomenon represents an important part of Central American folklore and cultural heritage, with documented accounts and traditions spanning generations."
+      "summary": "La Siguanaba is a shapeshifting female spirit of Central American folklore who appears to lone travellers — typically unfaithful or wayward men — as a beautiful long-haired woman seen from behind, then turns to reveal a horrifying face (a horse skull or a death's head). She lures her victims to ravines or rivers, where they may be driven mad or killed.",
+      "full": "La Siguanaba (also Sihuanaba, Ciguanaba; Cigua / La Sucia in Honduras and Nicaragua; Cegua in Costa Rica; macihuatli in parts of Mexico) is one of the most widespread female-spirit figures of Central American folklore, present from southern Mexico through Costa Rica. She appears as a beautiful, long-haired woman bathing in a river or walking a country road at night, attractive at a distance and from behind; when her would-be admirer approaches she turns and reveals a horrifying face — most often a horse-skull, sometimes a death's-head or a hollow-eyed visage — and lures or chases the victim into a ravine, river, or wilderness where he is driven mad, falls to his death, or is found dazed days later. In Salvadoran Cuscatleca tradition recorded by Miguel Ángel Espino in 'Mitología de Cuscatlán' (1919) she was originally called Sihuehuet ('beautiful woman' in Nahuat), an unfaithful queen punished by Tlaloc for her infidelity to a god-figure (Lucero de la Mañana / the Morning Star); she is also said to be the mother of the Cipitío, a small mischievous boy spirit. The figure overlaps with Mexican La Llorona but is distinguished by her pre-Columbian Nahuat etymology (cihuatl 'woman' / cihuanahual or cihuanauac 'concubine, female spirit') and by the horse-skull or skull face that is her hallmark. Traditional defences include making the sign of the cross or biting one's machete. The legend has functioned both as a cautionary tale aimed at unfaithful men and as a colonial/postcolonial marker of indigenous-inflected Central American identity."
     },
     "etymology": {
-      "origin": "| Central American |",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From Pipil/Nahuat: most likely from cihuatl ('woman') combined with nahual ('spirit / shapeshifter') or with -nauac ('thing of'); the form sihuehuet ('beautiful woman') is also recorded as her original name in Salvadoran tradition.",
+      "meaning": "Variously glossed as 'horrible woman', 'spirit-woman', or 'concubine / female being'.",
+      "first_use": "Pre-Columbian oral tradition (oral); first major printed compilation in Miguel Ángel Espino's 'Mitología de Cuscatlán' (1919)."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "GHOST_HAUNTING",
-      "type": "Vengeful spirit",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Vengeful female spirit",
+      "subtype": "Shapeshifting wayside apparition",
+      "variant": "Central American (Pipil/Nahuat-rooted)"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "la-llorona", "name": "La Llorona", "relationship": "similar", "description": "Mexican weeping-woman spirit; closely associated and frequently confused with Siguanaba" },
+      { "id": "cipitio", "name": "El Cipitío", "relationship": "related", "description": "Small mischievous boy-spirit identified in Salvadoran tradition as Siguanaba's son" },
+      { "id": "cadejo", "name": "El Cadejo", "relationship": "related", "description": "Companion Central American folk figure (a black or white dog spirit) often paired with Siguanaba and Cipitío" },
+      { "id": "patasola", "name": "La Patasola", "relationship": "similar", "description": "Colombian one-legged female forest spirit with comparable motifs" },
+      { "id": "chiltota-or-tunda", "name": "La Tunda", "relationship": "similar", "description": "Pacific-coast Colombian/Ecuadorian female luring spirit" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["long black hair", "white or pale dress"],
+      "features": [
+        { "feature": "Beautiful from behind", "description": "Appears as a beautiful long-haired woman seen from behind, often bathing or washing clothes in a river.", "frequency": "always" },
+        { "feature": "Horrific face on revelation", "description": "When she turns, her face is revealed to be a horse skull, a human skull, or a deathly hollow visage.", "frequency": "always" },
+        { "feature": "Long unkempt hair", "description": "Very long black hair, sometimes covering her face until the moment of revelation.", "frequency": "common" },
+        { "feature": "Long fingernails or claws", "description": "Some regional accounts emphasise long, claw-like nails.", "frequency": "occasional" }
+      ],
+      "morphology": "Humanoid female apparition with a non-human face; can appear, change form, and disappear at will."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Lures men to ravines and rivers", "description": "Draws unfaithful or wayward men away from safe paths into wilderness, ravines, or rivers.", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Maddening victims", "description": "Witnesses are typically driven mad, lose memory, or fall ill after the encounter.", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Shapeshifting / face revelation", "description": "Changes from beautiful woman to horror-face at the moment of contact.", "frequency": "always", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "aggressive",
+      "social_structure": "solitary",
+      "habitat_preference": ["riverbanks", "country roads at night", "ravines (barrancos)", "rural wilderness", "lonely forests"],
+      "patterns": [
+        "Targets men travelling alone, especially unfaithful husbands or drunkards",
+        "Encountered near water and at crossroads",
+        "Can be repelled by the sign of the cross or by biting a machete blade"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "| Central American |",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Central American folklore from southern Mexico to Costa Rica, with regional variants in El Salvador, Guatemala, Honduras, Nicaragua, and Costa Rica.",
+      "continents": ["North America"],
+      "countries": ["El Salvador", "Guatemala", "Honduras", "Nicaragua", "Costa Rica", "Mexico (southern states)"],
+      "regions": ["Cuscatlán (El Salvador)", "Pacific Guatemala", "rural Honduras", "rural Nicaragua", "Costa Rican countryside"]
     },
     "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "Pre-Columbian (oral)",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Indigenous Pipil/Nahuat oral tradition; printed in Miguel Ángel Espino, Mitología de Cuscatlán (1919)"
+      },
+      "peak_activity_periods": [
+        { "period": "Late 19th–early 20th century", "description": "Major period of compilation by Central American folklorists (Espino in El Salvador; later compilers in Guatemala, Honduras, and Costa Rica)." }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "| Central American |",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Indigenous Mesoamerican (especially Pipil/Nahuat) oral tradition of female nahual / cihuatl spirits, transformed under Spanish colonial Catholic influence into a moralising apparition warning against male infidelity.",
+      "earliest_accounts": "Pre-Columbian oral traditions later compiled by Central American folklorists; Espino's Mitología de Cuscatlán (1919) is the foundational printed source for the Salvadoran tradition.",
+      "folklore_connections": "Closely related to Mexican La Llorona; sister-figure to El Cadejo and El Cipitío in the canonical trio of Salvadoran folk legends; comparable to South American Patasola and Tunda."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "Pre-Columbian", "event": "Pipil/Nahuat-speaking communities of Cuscatlán transmit oral traditions of cihuatl spirit-women", "significance": "Pre-contact substrate of the Siguanaba figure", "source": "Reconstructed from Nahuat etymology and ethnohistory" },
+      { "date": "1919", "event": "Miguel Ángel Espino publishes 'Mitología de Cuscatlán' in El Salvador", "significance": "First major printed compilation of the Salvadoran Siguanaba/Sihuehuet legend", "source": "Espino, M. Á. (1919)" },
+      { "date": "20th century", "event": "Siguanaba/Cigua/Cegua becomes a fixture of Central American national folklore curricula and tourism", "significance": "Institutional consolidation across the region", "source": "Various national folklore compilations" }
+    ],
+    "modern_era": "La Siguanaba remains a defining figure of Central American identity in literature, theatre, and popular culture, with new treatments in contemporary Salvadoran, Guatemalan, and Honduran literature and film, and in diaspora communities in the United States."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -92,35 +145,108 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "siguanaba-evidence-espino-1919",
+        "type": "book",
+        "name": "Espino, Mitología de Cuscatlán",
+        "date": "1919",
+        "description": "Foundational Salvadoran compilation of the Siguanaba/Sihuehuet narrative and her relationship to Tlaloc and the Cipitío.",
+        "status": "verified",
+        "analysis": "Primary printed source for the Salvadoran Cuscatleca version of the legend.",
+        "source": "Espino, M. Á. (1919)"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Real spirit of the wilderness",
+        "description": "Within tradition, Siguanaba is a real spirit who haunts rivers, ravines, and country roads, punishing the unfaithful and warning the careless.",
+        "proponents": ["Tradition-bearers across Central America"],
+        "evidence_cited": ["Continuity of oral tradition", "Local first-person testimonies"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Cautionary folklore against male infidelity",
+        "description": "The legend functions as a moralising tale enforcing patriarchal norms about sexual fidelity and the dangers of nocturnal wandering, encoding social discipline rather than describing an external being.",
+        "proponents": ["Latin American folklorists", "Feminist re-readings of Central American folklore"],
+        "evidence_cited": ["Targeted at unfaithful men in nearly all variants", "Cross-cultural pattern of female-spirit cautionary tales"]
+      },
+      {
+        "name": "Colonial-era reframing of indigenous spirit",
+        "description": "An indigenous cihuatl/nahual figure was reshaped under Spanish Catholic missionary and colonial rule into a punishing apparition aligned with Christian moral teaching.",
+        "proponents": ["Mesoamerican ethnohistorians"],
+        "evidence_cited": ["Pipil/Nahuat etymology beneath the Spanish name", "Insertion of a Christian-style moral framework over a pre-Christian figure"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Salvadoran Cuscatleca tradition (Sihuehuet / Siguanaba)",
+        "Guatemalan La Siguanaba tradition",
+        "Honduran Cigua / La Sucia tradition",
+        "Costa Rican Cegua tradition",
+        "Nicaraguan Cigua tradition"
+      ],
+      "stories": [
+        "Sihuehuet and Tlaloc (Mitología de Cuscatlán, 1919)",
+        "Siguanaba and the Cipitío (Salvadoran cycle)",
+        "Numerous regional country-road encounter tales"
+      ],
+      "beliefs": "Held in tradition as a real spirit; treated in modern public culture as the leading folkloric figure of Salvadoran and broader Central American identity."
+    },
+    "indigenous": {
+      "cultures": ["Pipil (Nawat-speaking; El Salvador)", "Lenca (Honduras and El Salvador)", "K'iche' Maya (Guatemala)"],
+      "significance": "The Siguanaba/Sihuehuet figure preserves a deep substrate of pre-Columbian female-spirit (cihuatl/nahual) tradition.",
+      "sensitivity_note": "Conflating Siguanaba uncritically with Mexican La Llorona erases the distinct Pipil/Nahuat substrate of the Central American figure.",
+      "respect_guidelines": "Acknowledge Pipil/Nawat etymology and Mesoamerican origins; do not treat Siguanaba as merely a 'Salvadoran La Llorona'."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Miguel Ángel Espino, Mitología de Cuscatlán (1919)",
+        "Salarrué (Salvador Salazar Arrué), Cuentos de barro (1933)",
+        "Various 20th-century compilations of Central American folk legends"
+      ],
+      "film_tv": [
+        "La Siguanaba (Salvadoran short and feature films, multiple)",
+        "Appearances in Central American horror cinema and television"
+      ],
       "games": [],
-      "other": []
+      "music": [],
+      "other": [
+        "Statues and murals of Siguanaba and the Cipitío in El Salvador (notably in towns of La Libertad and elsewhere)",
+        "Annual folkloric festivals in El Salvador and Guatemala"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Miguel Ángel Espino", "affiliation": "Independent (Salvadoran writer)", "contribution": "Foundational compilation of Salvadoran Cuscatleca mythology including Siguanaba", "period": "1910s–1960s" },
+      { "name": "Salvador Salazar Arrué (Salarrué)", "affiliation": "Independent (Salvadoran writer)", "contribution": "Literary treatments of Salvadoran folklore including Siguanaba motifs", "period": "1920s–1970s" }
+    ],
+    "organizations": [
+      { "name": "Secretaría de Cultura de la Presidencia, El Salvador", "url": "https://www.cultura.gob.sv", "focus": "National folklore and cultural heritage" }
+    ],
+    "ongoing_studies": "Contemporary Central American folkloristics and Mesoamerican studies continue to examine the Pipil/Nawat substrate of the Siguanaba figure and its colonial-era reshaping."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-sihuanaba", "type": "website", "title": "Sihuanaba", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Sihuanaba", "accessed": "2026-05-07" },
+    { "id": "espino-1919", "type": "book", "title": "Mitología de Cuscatlán", "authors": ["Miguel Ángel Espino"], "publication": "El Salvador", "date": "1919" },
+    { "id": "salarrue-1933", "type": "book", "title": "Cuentos de barro", "authors": ["Salvador Salazar Arrué (Salarrué)"], "publication": "El Salvador", "date": "1933" }
+  ]
 }

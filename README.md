@@ -1,322 +1,178 @@
 # La Siguanaba
 
-> *"Ancient spirits walk among us"*
+> La Siguanaba is a shapeshifting female spirit of Central American folklore who appears to lone travellers — typically unfaithful or wayward men — as a beautiful long-haired woman seen from behind, then turns to reveal a horrifying face (a horse skull or a death's head). She lures her victims to ravines or rivers, where they may be driven mad or killed.
 
-[![API Version](https://img.shields.io/badge/api-v1.0.0-blue)]()
-[![Last Updated](https://img.shields.io/badge/updated-2026--01--14-green)]()
-[![Category](https://img.shields.io/badge/category-GHOST HAUNTING-purple)]()
-[![Status](https://img.shields.io/badge/status-documented-brightgreen)]()
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-07-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-documented-blue)
 
 ---
-
 ## Quick Reference
 
 | Property | Value |
-|----------|-------|
+|---|---|
 | **ID** | `siguanaba` |
 | **Category** | GHOST_HAUNTING |
-| **Classification** | Vengeful spirit |
-| **Primary Region** | Central America |
-| **Cultural Origin** | Central American |
-| **Status** | Documented |
+| **Subcategory** | Vengeful female spirit (Central American folklore) |
+| **First recorded** | Pre-Columbian |
+| **Primary range** | Central American folklore from southern Mexico to Costa Rica, with regional variants in El Salvador, Guatemala, Honduras, Nicaragua, and Costa Rica |
+| **Status** | documented |
 
 ---
-
 ## Overview
 
-Ghostly woman who appears beautiful from behind but has a horrific face, punishing unfaithful men
-
-This phenomenon represents an important part of Central American folklore and cultural heritage, with documented accounts and traditions spanning generations.
+La Siguanaba (also Sihuanaba, Ciguanaba; Cigua / La Sucia in Honduras and Nicaragua; Cegua in Costa Rica; macihuatli in parts of Mexico) is one of the most widespread female-spirit figures of Central American folklore, present from southern Mexico through Costa Rica. She appears as a beautiful, long-haired woman bathing in a river or walking a country road at night, attractive at a distance and from behind; when her would-be admirer approaches she turns and reveals a horrifying face — most often a horse-skull, sometimes a death's-head or a hollow-eyed visage — and lures or chases the victim into a ravine, river, or wilderness where he is driven mad, falls to his death, or is found dazed days later. In Salvadoran Cuscatleca tradition recorded by Miguel Ángel Espino in 'Mitología de Cuscatlán' (1919) she was originally called Sihuehuet ('beautiful woman' in Nahuat), an unfaithful queen punished by Tlaloc for her infidelity to a god-figure (Lucero de la Mañana / the Morning Star); she is also said to be the mother of the Cipitío, a small mischievous boy spirit. The figure overlaps with Mexican La Llorona but is distinguished by her pre-Columbian Nahuat etymology (cihuatl 'woman' / cihuanahual or cihuanauac 'concubine, female spirit') and by the horse-skull or skull face that is her hallmark. Traditional defences include making the sign of the cross or biting one's machete. The legend has functioned both as a cautionary tale aimed at unfaithful men and as a colonial/postcolonial marker of indigenous-inflected Central American identity.
 
 ---
+## Names & Aliases
 
-## Etymology & Names
+| Name | Origin | Meaning |
+|---|---|---|
+| Siguanaba | Spanish / El Salvador, Guatemala |  |
+| Sihuanaba | Spanish (alt.) / El Salvador, Guatemala |  |
+| Ciguanaba | Spanish (alt.) / El Salvador |  |
+| Sihuehuet | Nahuat (Pipil) / El Salvador (Cuscatlán) | 'beautiful woman' — her original name in Salvadoran Cuscatleca tradition |
+| Cigua | Spanish (from Nahuatl cihuatl 'woman') / Honduras and Nicaragua |  |
+| Cegua | Spanish / Costa Rica |  |
+| La Sucia | Spanish / Honduras | 'the dirty one' |
+| Macihuatli | Nahuatl / parts of Mexico |  |
 
-### Primary Name
-- **La Siguanaba** — El Salvador, Guatemala, Honduras
+## Etymology
 
-### Alternative Names
-
-| Name | Language/Region | Notes |
-|------|-----------------|-------|
-| Cegua | Central America | Traditional name |
-| Segua | Central America | Traditional name |
-| Siguanaba | Central America | Traditional name |
-| Cigua | Central America | Traditional name |
-
----
-
-## Classification
-
-### Taxonomy
-```
-Category: GHOST_HAUNTING
-├── Type: Vengeful spirit
-└── Origin: Central American
-```
+- **Origin**: From Pipil/Nahuat: most likely from cihuatl ('woman') combined with nahual ('spirit / shapeshifter') or with -nauac ('thing of'); the form sihuehuet ('beautiful woman') is also recorded as her original name in Salvadoran tradition.
+- **Meaning**: Variously glossed as 'horrible woman', 'spirit-woman', or 'concubine / female being'.
+- **First use**: Pre-Columbian oral tradition (oral); first major printed compilation in Miguel Ángel Espino's 'Mitología de Cuscatlán' (1919).
 
 ---
-
-## Characteristics
-
-### Description
-
-Ghostly woman who appears beautiful from behind but has a horrific face, punishing unfaithful men
-
-### Cultural Significance
-
-This entity holds significant meaning within Central American culture and tradition. The phenomenon reflects deep cultural values and ancestral knowledge passed down through generations.
-
----
-
-## Distribution
-
-### Geographic Range
-
-**Primary Region:** Central America
-
-The phenomenon is primarily reported in Central America, with strongest traditions in Central American communities.
-
-### Cultural Context
-
-- **Origin Culture:** Central American
-- **Geographic Focus:** Central America
-- **Traditional Knowledge:** Passed through oral tradition
-- **Modern Status:** Still acknowledged in local folklore
-
----
-
-## History
-
-### Origins
-
-The La Siguanaba originates from Central American tradition in Central America. Stories and accounts have been passed down through generations, maintaining cultural significance.
-
-### Historical Timeline
-
-**Traditional Era (Pre-modern)**
-- Oral traditions establish phenomenon in cultural consciousness
-- Stories serve educational and cautionary purposes
-- Integrated into community belief systems
-
-**Colonial Period**
-- First documentation by outside observers
-- Cultural practices continue despite external pressures
-- Traditions maintained in local communities
-
-**Modern Era (20th-21st Century)**
-- Academic documentation and study
-- Cultural revival and preservation efforts
-- Continued relevance in contemporary society
-
----
-
-## Accounts & Encounters
-
-### Traditional Accounts
-
-The La Siguanaba features prominently in Central American folklore, with numerous traditional accounts passed through oral tradition. These stories serve important cultural functions including:
-
-- Moral instruction
-- Cultural identity preservation
-- Explanation of natural phenomena
-- Social cohesion
-
-### Contemporary Reports
-
-Modern accounts continue to emerge from Central America, suggesting ongoing cultural relevance and possibly genuine unexplained experiences.
-
----
-
-## Evidence & Documentation
-
-### Folklore Documentation
-
-- Oral traditions collected by anthropologists
-- Written accounts from cultural practitioners
-- Academic studies of Central American belief systems
-- Comparative folklore analysis
-
-### Cultural Artifacts
-
-- Traditional art depicting the phenomenon
-- Ceremonial objects related to protection or invocation
-- Place names and geographic features
-- Cultural practices and rituals
-
----
-
-## Theories & Interpretations
-
-### Cultural Perspective
-
-From within Central American tradition, the La Siguanaba represents:
-- Legitimate spiritual/supernatural reality
-- Important cultural knowledge
-- Connection to ancestral wisdom
-- Part of living tradition
-
-### Academic Analysis
-
-Scholars approach the phenomenon from multiple angles:
-- **Anthropological:** Cultural function and meaning
-- **Folkloric:** Story patterns and transmission
-- **Psychological:** Cognitive and social factors
-- **Historical:** Development and evolution of belief
-
-### Skeptical Viewpoint
-
-Skeptics often attribute accounts to:
-- Cultural conditioning and belief systems
-- Misidentification of natural phenomena
-- Psychological factors including suggestion
-- Social reinforcement of traditional narratives
-
----
-
-## Cultural Impact
-
-### Traditional Role
-
-In Central American culture, the La Siguanaba:
-- Serves educational purposes
-- Reinforces cultural values
-- Maintains connection to heritage
-- Provides framework for understanding the world
-
-### Modern Influence
-
-**Academic Interest:**
-- Subject of anthropological study
-- Folklore documentation projects
-- Cultural preservation initiatives
-- Comparative mythology research
-
-**Popular Culture:**
-- Featured in regional tourism
-- Depicted in local art and media
-- Subject of cultural festivals
-- Educational programs
-
-**Cultural Preservation:**
-- Efforts to document traditional knowledge
-- Integration into cultural education
-- Protection of sacred sites and practices
-- Respect for traditional beliefs
-
----
-
-## Research & Investigation
-
-### Academic Study
-
-Scholars from various disciplines have studied the La Siguanaba phenomenon:
-
-- Anthropologists documenting cultural beliefs
-- Folklorists analyzing narrative structures
-- Historians tracing development of traditions
-- Sociologists examining cultural functions
-
-### Cultural Authorities
-
-Traditional knowledge holders and cultural practitioners maintain the most authoritative understanding of the phenomenon within its original cultural context.
-
-### Ongoing Documentation
-
-Current efforts focus on:
-- Recording oral traditions before they are lost
-- Respectful academic documentation
-- Cultural preservation programs
-- Community-led research initiatives
-
----
-
-## Cultural Sensitivity & Respect
-
-### Important Considerations
-
-When engaging with this phenomenon:
-
-- **Respect Cultural Origins:** Recognize this as living cultural tradition
-- **Avoid Appropriation:** Do not remove from cultural context
-- **Consult Communities:** Seek permission and guidance from cultural authorities
-- **Accurate Representation:** Present information respectfully and accurately
-- **Support Preservation:** Contribute to cultural preservation efforts
-
-### Guidelines for Researchers
-
-- Work collaboratively with communities
-- Obtain proper permissions
-- Share findings with source communities
-- Respect restrictions on sacred knowledge
-- Provide fair compensation and credit
-
----
-
 ## Related Phenomena
 
-### Similar Entities
-
-- [Pontianak](/pontianak) - Southeast Asian vampire ghost
-- [Hantu Raya](/hantu-raya) - Malay demon spirit
-- [La Llorona](/la-llorona) - Weeping woman spirit
-
----
-
-## Sources & Further Reading
-
-See [SOURCES.md](./SOURCES.md) for complete bibliography and references.
-
-### Recommended Starting Points
-
-- Academic studies of Central American folklore
-- Anthropological surveys of Central America
-- Cultural documentation projects
-- Traditional oral histories (where accessible)
+- [La Llorona](../la-llorona/) — _similar_: Mexican weeping-woman spirit; closely associated and frequently confused with Siguanaba
+- [El Cipitío](../cipitio/) — _related_: Small mischievous boy-spirit identified in Salvadoran tradition as Siguanaba's son
+- [El Cadejo](../cadejo/) — _related_: Companion Central American folk figure (a black or white dog spirit) often paired with Siguanaba and Cipitío
+- [La Patasola](../patasola/) — _similar_: Colombian one-legged female forest spirit with comparable motifs
+- [La Tunda](../chiltota-or-tunda/) — _similar_: Pacific-coast Colombian/Ecuadorian female luring spirit
 
 ---
+## Physical Description
 
-## Contribution Guidelines
+- **Coloration**: long black hair, white or pale dress
+- **Morphology**: Humanoid female apparition with a non-human face; can appear, change form, and disappear at will.
 
-This documentation is part of the Wyrdness project to preserve and present paranormal and folkloric phenomena respectfully.
+### Features
 
-### How to Contribute
+| Feature | Description | Frequency |
+|---|---|---|
+| Beautiful from behind | Appears as a beautiful long-haired woman seen from behind, often bathing or washing clothes in a river. | always |
+| Horrific face on revelation | When she turns, her face is revealed to be a horse skull, a human skull, or a deathly hollow visage. | always |
+| Long unkempt hair | Very long black hair, sometimes covering her face until the moment of revelation. | common |
+| Long fingernails or claws | Some regional accounts emphasise long, claw-like nails. | occasional |
 
-- Submit corrections or additional information
-- Provide cultural context and traditional knowledge (with permission)
-- Share academic sources and references
-- Suggest related phenomena
+## Reported Abilities
 
-### Standards
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Lures men to ravines and rivers | Draws unfaithful or wayward men away from safe paths into wilderness, ravines, or rivers. | always | folklore |
+| Maddening victims | Witnesses are typically driven mad, lose memory, or fall ill after the encounter. | common | folklore |
+| Shapeshifting / face revelation | Changes from beautiful woman to horror-face at the moment of contact. | always | folklore |
 
-- Cultural sensitivity and respect required
-- Academic rigor expected
-- Proper attribution mandatory
-- Community consultation encouraged
+## Behavior
+
+- **Activity**: nocturnal
+- **Disposition**: aggressive
+- **Social structure**: solitary
+- **Habitat**: riverbanks, country roads at night, ravines (barrancos), rural wilderness, lonely forests
 
 ---
+## Distribution
 
+Central American folklore from southern Mexico to Costa Rica, with regional variants in El Salvador, Guatemala, Honduras, Nicaragua, and Costa Rica.
+
+
+---
+## Historical Timeline
+
+| Date | Event | Significance |
+|---|---|---|
+| Pre-Columbian | Pipil/Nahuat-speaking communities of Cuscatlán transmit oral traditions of cihuatl spirit-women | Pre-contact substrate of the Siguanaba figure |
+| 1919 | Miguel Ángel Espino publishes 'Mitología de Cuscatlán' in El Salvador | First major printed compilation of the Salvadoran Siguanaba/Sihuehuet legend |
+| 20th century | Siguanaba/Cigua/Cegua becomes a fixture of Central American national folklore curricula and tourism | Institutional consolidation across the region |
+
+## Evidence
+
+### Documentary
+
+| Name | Date | Description | Status |
+|---|---|---|---|
+| Espino, Mitología de Cuscatlán | 1919 | Foundational Salvadoran compilation of the Siguanaba/Sihuehuet narrative and her relationship to Tlaloc and the Cipitío. | verified |
+
+---
+## Theories & Explanations
+
+### Paranormal / Cryptozoological
+
+**Real spirit of the wilderness** _(Tradition-bearers across Central America)_
+
+Within tradition, Siguanaba is a real spirit who haunts rivers, ravines, and country roads, punishing the unfaithful and warning the careless.
+
+### Skeptical
+
+**Cautionary folklore against male infidelity** _(Latin American folklorists, Feminist re-readings of Central American folklore)_
+
+The legend functions as a moralising tale enforcing patriarchal norms about sexual fidelity and the dangers of nocturnal wandering, encoding social discipline rather than describing an external being.
+
+**Colonial-era reframing of indigenous spirit** _(Mesoamerican ethnohistorians)_
+
+An indigenous cihuatl/nahual figure was reshaped under Spanish Catholic missionary and colonial rule into a punishing apparition aligned with Christian moral teaching.
+
+
+## Indigenous Perspectives
+
+> ⚠️ **Conflating Siguanaba uncritically with Mexican La Llorona erases the distinct Pipil/Nahuat substrate of the Central American figure.**
+
+**Cultures**: Pipil (Nawat-speaking; El Salvador), Lenca (Honduras and El Salvador), K'iche' Maya (Guatemala)
+
+The Siguanaba/Sihuehuet figure preserves a deep substrate of pre-Columbian female-spirit (cihuatl/nahual) tradition.
+
+_Guidelines: Acknowledge Pipil/Nawat etymology and Mesoamerican origins; do not treat Siguanaba as merely a 'Salvadoran La Llorona'._
+
+## Popular Culture
+
+**Literature**: Miguel Ángel Espino, Mitología de Cuscatlán (1919); Salarrué (Salvador Salazar Arrué), Cuentos de barro (1933); Various 20th-century compilations of Central American folk legends
+
+**Film / TV**: La Siguanaba (Salvadoran short and feature films, multiple); Appearances in Central American horror cinema and television
+
+**Other**: Statues and murals of Siguanaba and the Cipitío in El Salvador (notably in towns of La Libertad and elsewhere); Annual folkloric festivals in El Salvador and Guatemala
+
+---
+## Research
+
+### Researchers
+
+| Name | Affiliation | Contribution | Period |
+|---|---|---|---|
+| Miguel Ángel Espino | Independent (Salvadoran writer) | Foundational compilation of Salvadoran Cuscatleca mythology including Siguanaba | 1910s–1960s |
+| Salvador Salazar Arrué (Salarrué) | Independent (Salvadoran writer) | Literary treatments of Salvadoran folklore including Siguanaba motifs | 1920s–1970s |
+
+### Organizations
+
+- [Secretaría de Cultura de la Presidencia, El Salvador](https://www.cultura.gob.sv) — National folklore and cultural heritage
+
+Contemporary Central American folkloristics and Mesoamerican studies continue to examine the Pipil/Nawat substrate of the Siguanaba figure and its colonial-era reshaping.
+
+---
+## Sources
+
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
+
+
+## How to Report a Sighting
+
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
+
+---
 ## License
 
-- **Data:** CC0-1.0 (Public Domain)
-- **Documentation:** CC-BY-4.0 (Attribution Required)
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
 
 ---
-
-## Metadata
-
-```json
-{
-  "id": "siguanaba",
-  "name": "La Siguanaba",
-  "category": "GHOST_HAUNTING",
-  "region": "Central America",
-  "culture": "Central American",
-  "version": "1.0.0",
-  "last_updated": "2026-01-14"
-}
-```
-
----
-
-**Note:** This documentation presents the La Siguanaba phenomenon respectfully within its cultural context. The information is compiled from various sources and represents both traditional knowledge and academic study. Always approach cultural traditions with respect and sensitivity.
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._
